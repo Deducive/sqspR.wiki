@@ -9,7 +9,8 @@ The at-present single function in this package imports the Squarespace XML, pars
 ## Functions
 There's just one function:
 
-`sqspRex` the arguments are:
+`sqspRex`
+The arguments are:
 
 1. `file.types` - a vector of the file types of your previously uploaded downloadables, eg doc, xls, pdf, xlsx.
 2. `local.path` - the local path of the XML file
