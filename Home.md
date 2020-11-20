@@ -4,6 +4,8 @@ The only way to export your Squarespace site content is to an XML format that is
 
 What if you only need those downloadable files, such as PDFs? Unless you feel like parsing the exported XML or reconstituting into a Wordpress site, you're stuck. In fact, the latter option doesn't always work, hence why we wrote this package.
 
+We wrote it in `R`, because that's the language we use and love the most.
+
 The at-present single function in this package imports the Squarespace XML, parses for links and creates a dataframe of downloadable links.
 
 ## Functions
