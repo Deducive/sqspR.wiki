@@ -12,14 +12,14 @@ The second function `sqspRimg` gets the links to all the images that you uploade
 
 ## Functions
 
-1. `sqspRex`
+`sqspRex`
 The arguments are:
 
 1. `file.types` - a vector of the file types of your previously uploaded downloadables, eg doc, xls, pdf, xlsx.
 2. `local.path` - the local path of the XML file
 3. `site.stem`  - the alias of your Squarespace site. For instance if you site is www.my-site.com your Squarespace alias may be something like mysite.squarespace.com or my-site.squarespace.com . This argument should not have the http prefix
 
-2. `sqspRimg`
+`sqspRimg`
 The arguments are:
 1. `file.types` - a vector of the image file types of your previously uploaded images, eg png, jpg, bmp, gif.
 2. `local.path` - the local path of the XML file
